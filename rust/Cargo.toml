@@ -1,0 +1,21 @@
+[package]
+name="SpaceMongerX"
+version="0.2.0"
+edition="2021"
+
+[dependencies]
+eframe={version="0.31",default-features=false,features=["glow","default_fonts","persistence"]}
+sysinfo={version="0.33",default-features=false,features=["disk"]}
+trash="5"
+open="5"
+chrono="0.4"
+serde={version="1",features=["derive"]}
+
+[profile.release]
+opt-level=2
+strip=true
+
+[features]
+preview = ["eframe/__screenshot"]
+
+

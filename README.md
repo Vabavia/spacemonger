@@ -1,3 +1,10 @@
+# SpaceMongerX
+
+[**Rust port for Windows and universal macOS**](rust/README.md) · [Source](rust/src) · [Feature comparison](rust/COMPARISON.md)
+
+The Rust implementation lives in `rust/`. It adds a synchronized filesystem tree, file type legend and macOS package and metadata support. Build it with `cargo build --release --locked --manifest-path rust/Cargo.toml`. The original C++ project and its documentation follow below.
+
+---
 # SpaceMonger
 
 [![build](https://github.com/JRpersonal/spacemonger/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/JRpersonal/spacemonger/actions/workflows/build.yml)
@@ -371,3 +378,4 @@ SpaceMonger is free software under the [MIT License](LICENSE.txt).
 The executable statically links MFC and the MSVC runtime and has no other
 dependencies. Licenses of everything involved are listed in
 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+

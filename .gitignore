@@ -7,3 +7,6 @@ Release/
 *.opt
 .memdb/
 .memtrace/
+
+/target/
+/dist/

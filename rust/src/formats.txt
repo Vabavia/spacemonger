@@ -1,0 +1,60 @@
+0|MPEG-4|mp4 m4v mp4v f4v m4p|video/mp4|public.mpeg-4
+0|Matroska|mkv mk3d mks|video/x-matroska|org.matroska.mkv
+0|QuickTime|mov qt moov|video/quicktime|com.apple.quicktime-movie
+0|AVI|avi divx xvid|video/x-msvideo|public.avi
+0|WebM|webm|video/webm|org.webmproject.webm
+0|MPEG|mpg mpeg mpe m1v m2v m2p m2t m2ts mts ts vob vro mod tod|video/mpeg video/mp2t|public.mpeg
+0|Windows Media|wmv asf wmx dvr-ms wtv|video/x-ms-wmv
+0|Mobile video|3gp 3g2 3gpp 3gpp2|video/3gpp
+0|Digital video|dv dif mxf r3d braw y4m yuv prores avchd h264 h265 h266 av1 hevc 264 265 m4s
+0|Video|flv fli flc ogv ogm rm rmvb ra vid amv mpeg4 m2v4 swf|video/|public.movie public.video
+1|JPEG|jpg jpeg jpe jfif jif jfi pjpg pjpeg|image/jpeg|public.jpeg
+1|JPEG 2000|jp2 j2k jpf jpx jpm mj2|image/jp2|public.jpeg-2000
+1|JPEG XL|jxl|image/jxl
+1|PNG|png apng|image/png|public.png
+1|HEIF|heif heic hif heics heifs|image/heic image/heif|public.heic public.heif
+1|AVIF|avif avifs|image/avif|public.avif
+1|WebP|webp|image/webp|org.webmproject.webp
+1|GIF|gif|image/gif|com.compuserve.gif
+1|TIFF|tif tiff bigtiff|image/tiff|public.tiff
+1|Bitmap|bmp dib rle|image/bmp|com.microsoft.bmp
+1|SVG|svg svgz|image/svg+xml|public.svg-image
+1|Icons|ico icns cur ani|image/x-icon|com.apple.icns
+1|Photoshop|psd psb pdd|image/vnd.adobe.photoshop|com.adobe.photoshop-image
+1|Camera RAW|raw dng cr2 cr3 crw nef nrw arw srf sr2 rw2 orf raf pef x3f dcr kdc erf 3fr fff iiq mos mrw mef rwl gpr bay cap eip|image/x-adobe-dng|public.camera-raw-image
+1|Graphics|ai eps epsf cdr cdt cgm emf wmf xcf kra ora afphoto afdesign aphoto sketch fig xd clip sai procreate ind indd idml pct pict pic pnt pntg tga pcx xbm xpm ppm pgm pbm pnm ps hdr exr dds ktx ktx2 qoi jxr wdp bpg jng mip fits fit|image/|public.image
+2|MP3|mp3 mp2 mp1 mpga|audio/mpeg|public.mp3
+2|AAC|aac m4a m4b m4r m4pa adts|audio/aac audio/mp4|public.aac-audio public.mpeg-4-audio
+2|WAVE|wav wave bwf rf64|audio/wav audio/x-wav|com.microsoft.waveform-audio
+2|FLAC|flac fla|audio/flac|org.xiph.flac
+2|AIFF|aif aiff aifc|audio/aiff|public.aiff-audio
+2|Ogg|ogg oga opus spx|audio/ogg|org.xiph.ogg-audio
+2|MIDI|mid midi kar rmi smf|audio/midi|public.midi-audio
+2|Audio|wma alac amr ac3 eac3 dts dtsma caf au snd aacp ape mpc mka tta wv dsf dff pcm aax aa voc m4sau xm it s3m tak aiffr sfx oga2 m3u m3u8 pls cue asx logicx band als flp aup aup3 rpp cda|audio/|public.audio
+3|PDF|pdf pdfx|application/pdf|com.adobe.pdf
+3|Microsoft Word|doc docx docm dot dotx dotm wps|application/msword application/vnd.openxmlformats-officedocument.wordprocessingml|com.microsoft.word org.openxmlformats.wordprocessingml
+3|Microsoft Excel|xls xlsx xlsm xlsb xlt xltm xltx xla xlam|application/vnd.ms-excel application/vnd.openxmlformats-officedocument.spreadsheetml|com.microsoft.excel org.openxmlformats.spreadsheetml
+3|PowerPoint|ppt pptx pptm pps ppsx pot potx ppsm|application/vnd.ms-powerpoint application/vnd.openxmlformats-officedocument.presentationml|com.microsoft.powerpoint org.openxmlformats.presentationml
+3|iWork|pages numbers key keynote template|application/vnd.apple.pages|com.apple.iwork
+3|OpenDocument|odt ods odp odg ott ots otp odf fodt fods sxw sxc|application/vnd.oasis.opendocument
+3|Rich text|rtf rtfd|application/rtf|public.rtf
+3|eBook|epub mobi azw azw3 fb2 fb2.zip djvu djv lit ibooks cbz cbr chm|application/epub+zip|org.idpf.epub-container
+3|Mail|eml emlx msg pst ost mbox olm tnef vcf vcard ics ical icalendar|message/rfc822|public.email-message
+3|Data|csv tsv json jsonl ndjson xml xsd xsl yaml yml toml plist ini cfg conf config properties db db3 sqlite sqlite3 sqlite-wal sqlite-shm sql mdb accdb dbf parquet feather arrow hdf hdf5 mat npy npz pkl ipynb tex bib log datatable|application/json application/xml application/x-sqlite3|public.json public.xml public.database
+3|Web|htm html xhtml mht mhtml webarchive css scss sass less vue svelte rss atom|text/html|public.html
+3|Source|rs c cpp cc cxx h hpp hh hxx m mm swift java kt kts go cs fs dart py pyw rb php pl lua js jsx tsx mjs cjs scala r jl asm s pas gradle cmake make proto zig clj erl ex exs hs vb bas vbs sh bash zsh fish bat cmd ps1 psd1 psm1 dockerfile lock diff patch|application/javascript|public.source-code public.script
+3|Text|txt text md markdown rst rstext asciidoc nfo info readme srt sub ssa ass vtt lrc org opml man adoc usfm|text/|public.text public.plain-text public.content.plain-text public.presentation public.spreadsheet
+3|CAD / 3D|dwg dxf dwt stl obj fbx blend blend1 3ds 3dm dae usd usdz usda usdc gltf glb stp step igs iges skp max prt sldprt sldasm vsd vsdx one onetoc2 xps oxps
+4|ZIP|zip zipx zip.001 z01 z02|application/zip|public.zip-archive
+4|7-Zip|7z 7z.001|application/x-7z-compressed|org.7-zip
+4|RAR|rar r00 r01|application/vnd.rar application/x-rar-compressed|com.rarlab.rar-archive
+4|Tar|tar tar.gz tar.bz2 tar.xz tar.zst tar.lz tar.lzma tgz tbz tbz2 txz tzst|application/x-tar|public.tar-archive
+4|Compressed|gz gzip bz bz2 bzip2 xz zst zstd lz lz4 lzma lzo z lzh lha arj ace cpio cab sit sitx hqx xar pax ar br sz snappy zlib|application/gzip application/x-bzip2 application/x-xz application/zstd|public.archive org.gnu.gnu-zip-archive
+4|Disk image|iso img dmg sparseimage sparsebundle cdriso toast nrg mdf mds udif ipsw wim esd swm vhd vhdx avhd avhdx vdi vmdk qcow qcow2 hdd pvm vbox ova ovf vmwarevm vmem vmsn|application/x-iso9660-image application/x-apple-diskimage|public.disk-image com.apple.disk-image
+4|Backup|bak backup bkp old tib tibx gho abk dump sql.gz
+5|Windows|exe com dll msi msp msix msixbundle sys appx appxbundle ocx cpl scr drv efi wimexe|application/x-dosexec application/vnd.microsoft.portable-executable|com.microsoft.windows-executable
+5|macOS|app bundle framework dylib kext pkg mpkg appex plugin xpc vst vst3 component qlgenerator prefpane scpt|application/x-mach-binary|com.apple.application com.apple.mach-o com.apple.installer-package
+5|Mobile|apk aab apks xapk ipa dex odex|application/vnd.android.package-archive
+5|Runtime|jar war ear class node so a lib o objlib pdb dsym wasm pyc pyo pyd whl gem deb rpm snap flatpak appimage run elf bin out ko|application/java-archive application/x-executable application/x-sharedlib application/x-pie-executable|public.executable public.unix-executable
+6|Font|ttf otf woff woff2 eot ttc fon fnt dfont|font/|public.font
+6|Other|tmp part crdownload torrent cache dat res pak data
